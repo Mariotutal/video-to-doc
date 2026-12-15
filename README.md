@@ -2,6 +2,8 @@
 
 `vtd` turns a recording of a class, a meeting, a seminar or a webinar into notes. Give it a video file, an audio file or a URL; it writes Markdown, and PDF too if you ask.
 
+Notes on checking a model’s quotes against the transcript: https://mariotutal.github.io/work/video-to-doc/.
+
 - **Without AI**, everything is processed on your machine: you get the transcript, a timeline of sections, the frames sampled from the video and a starter document that puts them together.
 - **With `--with-ai`**, a model writes the notes: a summary of each section, with its quotations checked against the transcript, then themes, follow-ups and a glossary. The model can be Anthropic's, OpenAI's, or one running on your machine through [Ollama](https://ollama.com/).
 
